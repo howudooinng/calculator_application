@@ -18,6 +18,5 @@ def multiply(a, b):
 
 def divide(a, b):
     if b == 0:
-       print("This is not logical")
-    else:
-       return a / b
+       return "Cannot divide by Zero"
+    return a / b

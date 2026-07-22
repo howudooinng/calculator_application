@@ -1,5 +1,10 @@
 #displaying the menu to the user to get the input.
 
+
+from calculator import add, substract, multiply, divide 
+
+
+
 def display_menu():
     print("=" * 40)
     print("       Welcome to Calculator App")
@@ -12,3 +17,23 @@ def display_menu():
     print("=" * 40)
 
 display_menu()
+
+choice = int(input("Enter your choice (1-4): "))
+
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+
+if choice == 1:
+    print("Result:", add(num1, num2))
+
+elif choice == 2:
+    print("Result:", substract(num1, num2))
+
+elif choice == 3:
+    print("Result:", multiply(num1, num2))
+
+elif choice == 4:
+    print("Result:", divide(num1, num2))
+
+else:
+    print("Invalid choice")
