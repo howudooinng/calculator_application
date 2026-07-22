@@ -1,0 +1,6 @@
+This Calculator Application is designed to keep 4 functionalities
+
+1) Addition
+2) Substraction
+3) multiplication
+4) Division
