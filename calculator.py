@@ -14,7 +14,10 @@ def substract(a, b):
 def multiply(a, b):
     return a * b
 
-#creating division fucntionality
+#creating division fucntionality and including divide by zero scenario
 
 def divide(a, b):
-    return a / b
+    if b == 0:
+       print("This is not logical")
+    else:
+       return a / b
